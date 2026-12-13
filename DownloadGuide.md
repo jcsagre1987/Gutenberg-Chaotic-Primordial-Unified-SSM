@@ -1,0 +1,7 @@
+https://huggingface.co/jcsagre1987/Unified_Gutenberg_Foundational_Checkpoint/tree/main
+
+Download the following
+
+gutenberg_chaos_diffusion_ssm_v0_4_0.pt
+20697662 Test03.pt
+74761141 Unified_Gutenberg_Foundational_Checkpoint.pt
